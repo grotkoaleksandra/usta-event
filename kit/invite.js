@@ -82,7 +82,7 @@
     $("#b-list").innerHTML = `
       <li><span>${t("date")}</span><i>${esc(fmtDate())}</i></li>
       <li><span>${t("time")}</span><i>${esc(timeRange)}</i></li>
-      <li><span>${t("place")}</span><i>${esc(c.place)}<br>${esc(L(c.address))} · <a href="${esc(map)}" target="_blank" rel="noopener">${t("map")}</a></i></li>`;
+      <li><span>${t("place")}</span><i>${esc(c.place)}<br>${esc(L(c.address))} · <a href="${esc(map)}" target="_blank" rel="noopener">${t("map")}</a>${c.facebookUrl ? ` · <a href="${esc(c.facebookUrl)}" target="_blank" rel="noopener">Facebook</a>` : ""}</i></li>`;
     $("#b-note").innerHTML = paras(L(c.note));
     const sign = L(c.sign) || c.host;
     $("#b-sign").textContent = sign;
@@ -192,7 +192,7 @@
       .observe($("#rsvp"));
   }
   $("#seal").addEventListener("click", open);
-  card.addEventListener("click", flip);
+  card.addEventListener("click", (e) => { if (!e.target.closest("a")) flip(); }); // links on the card only open
   card.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); flip(); } });
   $("#lang").addEventListener("click", () => { if (LANGS.length < 2) return; lang = lang === "pl" ? "en" : "pl"; store.set("inv-lang", lang); renderText(); });
 

@@ -152,7 +152,7 @@ body.opened .furn--bottom { position: static; }
 .ruled li:first-child { border-top: 1px solid var(--rule); }
 .ruled li span { font-weight: 800; text-transform: uppercase; letter-spacing: -.02em; }
 .ruled li i { text-align: right; }
-.ruled a { color: inherit; }
+.ruled a { color: inherit; white-space: nowrap; }
 .b-note { font-size: calc(var(--cw) * .043); line-height: 1.35; margin-top: calc(var(--cw) * .05); }
 .b-sign { margin-top: auto; text-align: right; font-size: calc(var(--cw) * .17); line-height: .8; white-space: nowrap; }
 .b-sign.long { font-size: calc(var(--cw) * .12); }

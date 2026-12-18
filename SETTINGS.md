@@ -49,7 +49,7 @@ The event's name is its folder name (e.g. `events/lato-2027/`): short, lowercase
 | `place` | The place's name, e.g. "Dom Kultury Ferment". |
 | `address` | Street, code, city. |
 | `mapUrl` | A Google Maps link. Empty = a search for the place and address. |
-| `facebookUrl` | Optional Facebook event link, shown under the reply form. |
+| `facebookUrl` | Optional Facebook event link, shown on the card next to the map link and under the reply form. |
 | `note` | The short text on the back of the card. An empty line (`\n\n`) starts a new paragraph. Keep it short: the card is small. |
 | `sign` | The handwritten signature on the card. Empty = `host`. |
 | `letter` | Optional longer letter under the card. **Empty = no letter section.** Paragraphs with `\n\n`. |
