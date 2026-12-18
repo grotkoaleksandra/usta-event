@@ -272,3 +272,5 @@ body.opened .furn--bottom { position: static; }
 #seal-txt, #seal-txt2 { font-family: var(--heavy); font-weight: 800; font-size: 46px; }
 /* USTA: the seal sits still (no pulsing) */
 .seal { animation: none; }
+/* USTA: "a ty?" sits above BĘDZIESZ? (the Ę accent ran into it) with room for its flourish */
+.rsvp-head .script { margin-bottom: .14em; padding-top: .25em; line-height: 1.1; }
