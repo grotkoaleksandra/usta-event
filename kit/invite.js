@@ -95,6 +95,8 @@
     $("#letter-text").innerHTML = paras(letter);
     $("#letter-sign").innerHTML = String(L(c.letterSign) || "").split("\n").map(esc).join("<br>");
     // page
+    const fb = $("#fb-link"); fb.hidden = !c.facebookUrl;
+    if (c.facebookUrl) { fb.firstElementChild.href = c.facebookUrl; fb.firstElementChild.textContent = lang === "pl" ? "Wydarzenie na Facebooku ↗" : "Facebook event ↗"; }
     $("#r-script").textContent = C.rsvpHead ? (C.rsvpHead.script[lang] || "") : t("kindly");
     const rh = $(".rsvp-head h2"); rh.textContent = C.rsvpHead ? (C.rsvpHead.heavy[lang] || "") : "RSVP";
     fitHead();

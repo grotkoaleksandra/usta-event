@@ -274,3 +274,7 @@ body.opened .furn--bottom { position: static; }
 .seal { animation: none; }
 /* USTA: "a ty?" sits above BĘDZIESZ? (the Ę accent ran into it) with room for its flourish */
 .rsvp-head .script { margin-bottom: .14em; padding-top: .25em; line-height: 1.1; }
+/* Facebook event link under the reply form */
+.fb-link { margin-top: 28px; text-align: center; font-size: 12px; font-weight: 600; text-transform: uppercase; letter-spacing: -.01em; }
+.fb-link a { display: inline-block; padding: 10px 0 2px; color: inherit; text-decoration: none; border-bottom: 1px solid var(--ink); }
+.fb-link[hidden] { display: none; }

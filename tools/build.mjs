@@ -109,6 +109,7 @@ function buildEvent(slug, client) {
   const sign = loc("sign", J.sign, false);
   const letter = loc("letter", J.letter, false);
   const letterSign = loc("letterSign", J.letterSign, false);
+  if (J.facebookUrl && !/^https:\/\//.test(J.facebookUrl)) problems.push("facebookUrl: a full link starting with https://, or leave it out");
   if (J.mapUrl && !/^https:\/\//.test(J.mapUrl)) problems.push("mapUrl: a full link starting with https://, or leave it empty");
 
   const card = J.card || {};
@@ -195,7 +196,7 @@ function buildEvent(slug, client) {
   const event = {
     host, voice, languages: langs, title, scriptName, heavyTitle,
     date: J.date, time: J.time, ...(J.timeEnd ? { timeEnd: J.timeEnd } : {}), tz, durationHours,
-    place: J.place, address, mapUrl: J.mapUrl || "", note,
+    place: J.place, address, mapUrl: J.mapUrl || "", ...(J.facebookUrl ? { facebookUrl: J.facebookUrl } : {}), note,
     ...(sign.pl || sign.en ? { sign } : {}),
     ...(letter.pl || letter.en ? { letter, letterSign } : {}),
     card: { number: card.number, titleHeavy: card.titleHeavy, titleScript: card.titleScript },
