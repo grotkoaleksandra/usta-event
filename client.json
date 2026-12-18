@@ -1,0 +1,24 @@
+{
+  "client": "USTA",
+  "site": "https://event.ustamagazyn.pl",
+  "current": "xmass-ferment-2026",
+  "supabaseUrl": "https://tnyqtpklljmrzmartdzh.supabase.co",
+  "supabaseAnonKey": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InRueXF0cGtsbGptcnptYXJ0ZHpoIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTc1NDg2NDcsImV4cCI6MjExMzEyNDY0N30.d9DEn4Gmum0hpwx5K4zul5jtG9JeL7-W2uC7N-85rzU",
+  "sender": "USTA",
+  "host": "USTA",
+  "voice": "we",
+  "languages": [
+    "pl",
+    "en"
+  ],
+  "colours": {
+    "ink": "#1d1b18",
+    "paper": "#e9e8e4",
+    "card": "#f4eedf"
+  },
+  "seal": {
+    "initials": "U",
+    "wax": "#c2301e"
+  },
+  "footer": false
+}

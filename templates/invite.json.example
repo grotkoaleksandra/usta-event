@@ -1,0 +1,36 @@
+{
+  "title": { "pl": "Letnia kolacja", "en": "Summer dinner" },
+  "scriptName": { "pl": "Letnia", "en": "Summer" },
+  "heavyTitle": { "pl": "KOLACJA", "en": "DINNER" },
+
+  "date": "2027-06-14",
+  "time": "19:00",
+  "timeEnd": "",
+  "durationHours": "",
+  "place": "Name of the place",
+  "address": { "pl": "ul. Przykładowa 1, 00-001 Warszawa", "en": "Przykładowa 1, 00-001 Warsaw" },
+  "mapUrl": "",
+
+  "note": {
+    "pl": "Krótki tekst na odwrocie karty.\n\nPusta linia robi nowy akapit.",
+    "en": "A short text on the back of the card.\n\nAn empty line starts a new paragraph."
+  },
+  "sign": "",
+
+  "letter": "",
+  "letterSign": "",
+
+  "card": { "number": "VI", "titleHeavy": "KOLACJA", "titleScript": "letnia", "photo": "", "cornerLeft": "", "cornerRight": "" },
+  "seal": {},
+  "colours": {},
+
+  "rsvp": {
+    "maybe": false,
+    "plusOne": true,
+    "message": true,
+    "extra": []
+  },
+
+  "footer": "",
+  "ogLine": ""
+}

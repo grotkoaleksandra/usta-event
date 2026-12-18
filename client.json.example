@@ -1,0 +1,17 @@
+{
+  "client": "Brand Name",
+  "site": "https://zaproszenie.brand-domain.pl",
+  "current": "",
+
+  "supabaseUrl": "",
+  "supabaseAnonKey": "",
+
+  "sender": "Brand Name",
+  "host": "Brand Name",
+  "voice": "we",
+  "languages": ["pl"],
+
+  "colours": { "ink": "#2a2926", "paper": "#e9e8e4", "card": "#f4eedf" },
+  "seal": { "initials": "B", "wax": "#6e1018" },
+  "footer": ""
+}

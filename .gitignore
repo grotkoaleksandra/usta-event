@@ -1,0 +1,8 @@
+# private: guest-list keys and links, client originals. NEVER commit these.
+.private/
+originals/
+.guest-list-link.txt
+*.key
+links.txt
+.DS_Store
+node_modules/
