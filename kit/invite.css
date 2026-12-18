@@ -267,3 +267,8 @@ body.opened .furn--bottom { position: static; }
 
 /* USTA: "Xmass" sits above FERMENT instead of running into it */
 .b-title .script { margin-bottom: calc(var(--cw) * -.015); }
+
+/* USTA: the script "U" read as a squiggle, so the seal uses the bold letter */
+#seal-txt, #seal-txt2 { font-family: var(--heavy); font-weight: 800; font-size: 46px; }
+/* USTA: the seal sits still (no pulsing) */
+.seal { animation: none; }
